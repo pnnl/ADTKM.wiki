@@ -35,4 +35,4 @@ Please view the [installation](./Installation) guide for how to initially get ev
 Please view the [usage](./Usage) guide once you have everything needed installed and configured. 
 
 ### File Structure
-Under the [BeagleboneFiles](../BeagleboneFiles) folder you will find folders containing the code for the wrappers, the ADC and the 61850 applications. 
+Under the [BeagleboneFiles](../tree/master/BeagleboneFiles) folder you will find folders containing the code for the wrappers, the ADC and the 61850 applications. 
